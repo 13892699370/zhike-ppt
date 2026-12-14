@@ -1,0 +1,20 @@
+node_modules/
+.next/
+__pycache__/
+.venv/
+backend/data/
+backend/.env
+frontend/.env.local
+*.pptx
+!frontend/public/*.pptx
+
+# 本地构建产物与缓存
+frontend/out/
+frontend/tsconfig.tsbuildinfo
+frontend/next-start.log
+**/.pytest_cache/
+
+# 挑战杯申报表（含团队成员与指导教师个人信息，不随代码公开）
+2027挑战杯校赛参赛作品申报表*.pdf
+2027挑战杯校赛参赛作品申报表*.docx
+大数据管理学院智课PPT挑战杯申报表.pdf

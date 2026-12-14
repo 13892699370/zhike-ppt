@@ -1,0 +1,14 @@
+WARNING zhike.qc: 质检发现 7 个问题：第1页《分蛋糕引出分数》：封面缺少 tagline 一句话核心介绍 | 第9页《同分母分数比大小》：要点页缺少 points 内容 | 第10页《分数与整数、平均分的区别》：要点页缺少 points 内容 | 第11页《这些分法错在哪》：要点页缺少 points 内容 | 第13页《练习答案解析》：要点页缺少 points 内容 | 整份课件缺少课堂练习页（exercise） | 整份课件缺少答案解析页（answer）
+[C] simple #1: ok total=35.2s outline=5.8s content=12.4s qc=16.9s calls=6 slides=14 issues=0 score=97.2
+WARNING zhike.qc: 质检发现 1 个问题：第1页《分蛋糕中的数学》：封面缺少 tagline 一句话核心介绍
+[C] simple #2: ok total=26.9s outline=4.9s content=9.5s qc=12.4s calls=5 slides=11 issues=0 score=92.9
+WARNING zhike.qc: 质检发现 1 个问题：第1页《分蛋糕的烦恼》：封面缺少 tagline 一句话核心介绍
+[C] simple #3: ok total=32.5s outline=5.2s content=12.0s qc=15.1s calls=6 slides=14 issues=0 score=95.3
+[C] medium #1: ok total=20.5s outline=7.4s content=13.0s qc=0.0s calls=5 slides=13 issues=0 score=95.6
+[C] medium #2: ok total=24.4s outline=8.9s content=15.3s qc=0.0s calls=5 slides=15 issues=0 score=93.2
+[C] medium #3: ok total=18.5s outline=6.6s content=11.6s qc=0.0s calls=5 slides=14 issues=0 score=91.0
+[C] code #1: ok total=20.5s outline=5.9s content=14.4s qc=0.0s calls=5 slides=15 issues=0 score=97.7
+[C] code #2: ok total=16.8s outline=5.3s content=11.3s qc=0.0s calls=5 slides=14 issues=0 score=99.2
+[C] code #3: ok total=22.1s outline=6.3s content=15.6s qc=0.0s calls=5 slides=16 issues=0 score=99.0
+
+写入 bench_results\C.json（共 9 次运行）

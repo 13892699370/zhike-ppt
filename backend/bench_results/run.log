@@ -1,0 +1,33 @@
+[A] simple #1: ok total=75.0s outline=18.7s content=29.8s qc=26.3s calls=3 slides=15 issues=0 score=90.2
+[A] simple #2: ok total=53.0s outline=7.1s content=31.3s qc=14.5s calls=3 slides=14 issues=0 score=97.9
+[A] simple #3: ok total=51.4s outline=14.0s content=37.2s qc=0.0s calls=2 slides=14 issues=0 score=97.2
+[A] medium #1: ok total=59.2s outline=12.6s content=46.5s qc=0.0s calls=2 slides=14 issues=0 score=99.0
+[A] medium #2: ok total=81.0s outline=13.3s content=67.6s qc=0.0s calls=2 slides=14 issues=0 score=99.6
+[A] medium #3: ok total=59.5s outline=19.8s content=39.5s qc=0.0s calls=2 slides=15 issues=0 score=97.4
+[A] code #1: ok total=68.1s outline=21.3s content=46.6s qc=0.0s calls=2 slides=14 issues=0 score=97.5
+[A] code #2: ok total=76.7s outline=8.1s content=44.2s qc=24.1s calls=3 slides=14 issues=0 score=97.5
+[A] code #3: ok total=64.8s outline=12.2s content=52.4s qc=0.0s calls=2 slides=14 issues=0 score=98.2
+
+写入 bench_results\A.json（共 9 次运行）
+[B] simple #1: ok total=24.8s outline=7.4s content=17.2s qc=0.0s calls=2 slides=13 issues=0 score=86.5
+[B] simple #2: ok total=23.0s outline=6.6s content=16.2s qc=0.0s calls=2 slides=15 issues=0 score=95.1
+[B] simple #3: ok total=48.9s outline=9.1s content=21.0s qc=18.6s calls=3 slides=15 issues=0 score=89.6
+[B] medium #1: ok total=40.2s outline=6.1s content=16.4s qc=17.6s calls=3 slides=14 issues=0 score=93.2
+[B] medium #2: ok total=32.6s outline=5.7s content=26.7s qc=0.0s calls=2 slides=13 issues=0 score=95.9
+[B] medium #3: ok total=21.3s outline=6.6s content=14.6s qc=0.0s calls=2 slides=14 issues=0 score=91.9
+[B] code #1: ok total=24.4s outline=5.9s content=18.3s qc=0.0s calls=2 slides=16 issues=0 score=96.6
+[B] code #2: ok total=23.4s outline=5.7s content=17.5s qc=0.0s calls=2 slides=14 issues=0 score=99.5
+[B] code #3: ok total=21.7s outline=5.1s content=16.3s qc=0.0s calls=2 slides=14 issues=0 score=99.4
+
+写入 bench_results\B.json（共 9 次运行）
+[C] simple #1: ok total=17.3s outline=5.5s content=11.7s qc=0.0s calls=5 slides=13 issues=0 score=97.7
+[C] simple #2: ok total=31.3s outline=5.0s content=12.0s qc=14.1s calls=5 slides=12 issues=0 score=97.1
+[C] simple #3: ok total=31.1s outline=5.2s content=12.2s qc=13.5s calls=5 slides=12 issues=0 score=97.7
+[C] medium #1: ok total=18.6s outline=6.5s content=12.0s qc=0.0s calls=5 slides=13 issues=0 score=97.6
+[C] medium #2: ok total=45.0s outline=7.7s content=15.3s qc=21.8s calls=6 slides=14 issues=0 score=92.9
+[C] medium #3: ok total=23.6s outline=8.3s content=15.2s qc=0.0s calls=5 slides=14 issues=0 score=92.8
+[C] code #1: ok total=17.8s outline=5.3s content=12.3s qc=0.0s calls=5 slides=14 issues=0 score=98.7
+[C] code #2: ok total=33.0s outline=5.6s content=13.1s qc=14.1s calls=6 slides=14 issues=0 score=97.3
+[C] code #3: ok total=20.7s outline=5.1s content=15.3s qc=0.0s calls=5 slides=15 issues=0 score=97.4
+
+写入 bench_results\C.json（共 9 次运行）

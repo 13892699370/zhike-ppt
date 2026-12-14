@@ -1,0 +1,1837 @@
+{
+  "condition": "C",
+  "label": "关闭推理 + 分批并行",
+  "env": {
+    "LLM_THINKING": "off",
+    "GENERATE_BATCH_SIZE": "4",
+    "GENERATE_MAX_PARALLEL": "3",
+    "LLM_MODEL": "deepseek-v4.1-flash"
+  },
+  "runs": [
+    {
+      "condition": "C",
+      "topic": "simple",
+      "prompt": "小学数学：认识分数",
+      "run": 1,
+      "ok": true,
+      "deck_id": "74570df89b91",
+      "perf": {
+        "task_id": "8b4e1ec741c5",
+        "created_at": 1796913739.081,
+        "model": "deepseek-v4.1-flash",
+        "thinking_mode": "off",
+        "prompt_chars": 9,
+        "ok": true,
+        "error_code": null,
+        "slides": 14,
+        "deck_id": "74570df89b91",
+        "content_mode": "batch:4x3",
+        "total_ms": 35187.1,
+        "retries": 0,
+        "llm_call_count": 6,
+        "stages": {
+          "topic_analysis": {
+            "status": "skipped",
+            "ms": null,
+            "started_at": null,
+            "ended_at": 1796913739.081,
+            "error_code": null,
+            "detail": {
+              "merged_into": "outline",
+              "reason": "主题分析与大纲规划由同一次 LLM 调用完成"
+            }
+          },
+          "outline": {
+            "status": "done",
+            "ms": 5750.7,
+            "started_at": 1796913739.081,
+            "ended_at": 1796913744.832,
+            "error_code": null,
+            "detail": {
+              "model": "deepseek-v4.1-flash",
+              "slides": 14
+            }
+          },
+          "content": {
+            "status": "done",
+            "ms": 12370.4,
+            "started_at": 1796913744.832,
+            "ended_at": 1796913757.203,
+            "error_code": null,
+            "detail": {
+              "slides": 14,
+              "mode": "batch:4x3",
+              "batches": 4,
+              "batch_size": 4,
+              "parallel": 3,
+              "failed_batches": 0,
+              "serial_fallback": 0
+            }
+          },
+          "quality_check": {
+            "status": "done",
+            "ms": 16918.5,
+            "started_at": 1796913757.203,
+            "ended_at": 1796913774.121,
+            "error_code": null,
+            "detail": {
+              "issues_before": 7,
+              "issues_after": 0,
+              "repaired": true
+            }
+          },
+          "page_design": {
+            "status": "done",
+            "ms": 0.3,
+            "started_at": 1796913774.121,
+            "ended_at": 1796913774.122,
+            "error_code": null,
+            "detail": {
+              "slides": 14,
+              "layouts": 8
+            }
+          },
+          "file_build": {
+            "status": "done",
+            "ms": 131.7,
+            "started_at": 1796913774.122,
+            "ended_at": 1796913774.253,
+            "error_code": null,
+            "detail": {
+              "bytes": 60005
+            }
+          },
+          "final_check": {
+            "status": "done",
+            "ms": 8.1,
+            "started_at": 1796913774.253,
+            "ended_at": 1796913774.261,
+            "error_code": null,
+            "detail": {
+              "deck_id": "74570df89b91"
+            }
+          }
+        },
+        "llm_calls": [
+          {
+            "purpose": "outline",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 5750.6,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 867,
+            "completion_tokens": 679,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 768,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 9397.6,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1859,
+            "completion_tokens": 913,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 9320.8,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1873,
+            "completion_tokens": 1144,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8198.8,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1911,
+            "completion_tokens": 1293,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 2972.4,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1721,
+            "completion_tokens": 258,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          },
+          {
+            "purpose": "repair",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 16913.2,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 4639,
+            "completion_tokens": 4705,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 256,
+            "error_code": null
+          }
+        ]
+      },
+      "quality": {
+        "slides": 14,
+        "issues": 0,
+        "issue_samples": [],
+        "avg_substance": 6.0,
+        "empty_pages": 0,
+        "field_completeness": 1.0,
+        "length_fit": 0.859,
+        "distinct_layouts": 8,
+        "avg_chars_per_page": 210.2,
+        "exercise_answer_match": true,
+        "rule_score": 97.2
+      }
+    },
+    {
+      "condition": "C",
+      "topic": "simple",
+      "prompt": "小学数学：认识分数",
+      "run": 2,
+      "ok": true,
+      "deck_id": "ef8bf1cce748",
+      "perf": {
+        "task_id": "8a06306f64fc",
+        "created_at": 1796913774.27,
+        "model": "deepseek-v4.1-flash",
+        "thinking_mode": "off",
+        "prompt_chars": 9,
+        "ok": true,
+        "error_code": null,
+        "slides": 11,
+        "deck_id": "ef8bf1cce748",
+        "content_mode": "batch:4x3",
+        "total_ms": 26915.0,
+        "retries": 0,
+        "llm_call_count": 5,
+        "stages": {
+          "topic_analysis": {
+            "status": "skipped",
+            "ms": null,
+            "started_at": null,
+            "ended_at": 1796913774.27,
+            "error_code": null,
+            "detail": {
+              "merged_into": "outline",
+              "reason": "主题分析与大纲规划由同一次 LLM 调用完成"
+            }
+          },
+          "outline": {
+            "status": "done",
+            "ms": 4902.5,
+            "started_at": 1796913774.27,
+            "ended_at": 1796913779.173,
+            "error_code": null,
+            "detail": {
+              "model": "deepseek-v4.1-flash",
+              "slides": 11
+            }
+          },
+          "content": {
+            "status": "done",
+            "ms": 9507.2,
+            "started_at": 1796913779.173,
+            "ended_at": 1796913788.68,
+            "error_code": null,
+            "detail": {
+              "slides": 11,
+              "mode": "batch:4x3",
+              "batches": 3,
+              "batch_size": 4,
+              "parallel": 3,
+              "failed_batches": 0,
+              "serial_fallback": 0
+            }
+          },
+          "quality_check": {
+            "status": "done",
+            "ms": 12368.0,
+            "started_at": 1796913788.68,
+            "ended_at": 1796913801.048,
+            "error_code": null,
+            "detail": {
+              "issues_before": 1,
+              "issues_after": 0,
+              "repaired": true
+            }
+          },
+          "page_design": {
+            "status": "done",
+            "ms": 0.2,
+            "started_at": 1796913801.048,
+            "ended_at": 1796913801.048,
+            "error_code": null,
+            "detail": {
+              "slides": 11,
+              "layouts": 9
+            }
+          },
+          "file_build": {
+            "status": "done",
+            "ms": 123.5,
+            "started_at": 1796913801.048,
+            "ended_at": 1796913801.171,
+            "error_code": null,
+            "detail": {
+              "bytes": 53672
+            }
+          },
+          "final_check": {
+            "status": "done",
+            "ms": 6.9,
+            "started_at": 1796913801.171,
+            "ended_at": 1796913801.178,
+            "error_code": null,
+            "detail": {
+              "deck_id": "ef8bf1cce748"
+            }
+          }
+        },
+        "llm_calls": [
+          {
+            "purpose": "outline",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 4902.5,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 867,
+            "completion_tokens": 648,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 768,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 5671.2,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1801,
+            "completion_tokens": 810,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 7111.1,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1859,
+            "completion_tokens": 965,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 9507.0,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1854,
+            "completion_tokens": 911,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "repair",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 12367.3,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 3475,
+            "completion_tokens": 3165,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 256,
+            "error_code": null
+          }
+        ]
+      },
+      "quality": {
+        "slides": 11,
+        "issues": 0,
+        "issue_samples": [],
+        "avg_substance": 4.6,
+        "empty_pages": 0,
+        "field_completeness": 1.0,
+        "length_fit": 0.645,
+        "distinct_layouts": 9,
+        "avg_chars_per_page": 137.1,
+        "exercise_answer_match": true,
+        "rule_score": 92.9
+      }
+    },
+    {
+      "condition": "C",
+      "topic": "simple",
+      "prompt": "小学数学：认识分数",
+      "run": 3,
+      "ok": true,
+      "deck_id": "bf69f8c7dcd3",
+      "perf": {
+        "task_id": "16e747e4f58c",
+        "created_at": 1796913801.187,
+        "model": "deepseek-v4.1-flash",
+        "thinking_mode": "off",
+        "prompt_chars": 9,
+        "ok": true,
+        "error_code": null,
+        "slides": 14,
+        "deck_id": "bf69f8c7dcd3",
+        "content_mode": "batch:4x3",
+        "total_ms": 32490.7,
+        "retries": 0,
+        "llm_call_count": 6,
+        "stages": {
+          "topic_analysis": {
+            "status": "skipped",
+            "ms": null,
+            "started_at": null,
+            "ended_at": 1796913801.187,
+            "error_code": null,
+            "detail": {
+              "merged_into": "outline",
+              "reason": "主题分析与大纲规划由同一次 LLM 调用完成"
+            }
+          },
+          "outline": {
+            "status": "done",
+            "ms": 5212.5,
+            "started_at": 1796913801.187,
+            "ended_at": 1796913806.4,
+            "error_code": null,
+            "detail": {
+              "model": "deepseek-v4.1-flash",
+              "slides": 14
+            }
+          },
+          "content": {
+            "status": "done",
+            "ms": 11986.4,
+            "started_at": 1796913806.4,
+            "ended_at": 1796913818.386,
+            "error_code": null,
+            "detail": {
+              "slides": 14,
+              "mode": "batch:4x3",
+              "batches": 4,
+              "batch_size": 4,
+              "parallel": 3,
+              "failed_batches": 0,
+              "serial_fallback": 0
+            }
+          },
+          "quality_check": {
+            "status": "done",
+            "ms": 15123.6,
+            "started_at": 1796913818.387,
+            "ended_at": 1796913833.51,
+            "error_code": null,
+            "detail": {
+              "issues_before": 1,
+              "issues_after": 0,
+              "repaired": true
+            }
+          },
+          "page_design": {
+            "status": "done",
+            "ms": 0.2,
+            "started_at": 1796913833.51,
+            "ended_at": 1796913833.51,
+            "error_code": null,
+            "detail": {
+              "slides": 14,
+              "layouts": 10
+            }
+          },
+          "file_build": {
+            "status": "done",
+            "ms": 154.5,
+            "started_at": 1796913833.51,
+            "ended_at": 1796913833.665,
+            "error_code": null,
+            "detail": {
+              "bytes": 61883
+            }
+          },
+          "final_check": {
+            "status": "done",
+            "ms": 7.3,
+            "started_at": 1796913833.665,
+            "ended_at": 1796913833.672,
+            "error_code": null,
+            "detail": {
+              "deck_id": "bf69f8c7dcd3"
+            }
+          }
+        },
+        "llm_calls": [
+          {
+            "purpose": "outline",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 5212.4,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 867,
+            "completion_tokens": 615,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 768,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8034.9,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1870,
+            "completion_tokens": 1038,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 10133.3,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1851,
+            "completion_tokens": 830,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8330.9,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1885,
+            "completion_tokens": 1178,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 2875.7,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1723,
+            "completion_tokens": 255,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          },
+          {
+            "purpose": "repair",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 15122.7,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 4483,
+            "completion_tokens": 4175,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 256,
+            "error_code": null
+          }
+        ]
+      },
+      "quality": {
+        "slides": 14,
+        "issues": 0,
+        "issue_samples": [],
+        "avg_substance": 5.08,
+        "empty_pages": 0,
+        "field_completeness": 1.0,
+        "length_fit": 0.765,
+        "distinct_layouts": 10,
+        "avg_chars_per_page": 151.6,
+        "exercise_answer_match": true,
+        "rule_score": 95.3
+      }
+    },
+    {
+      "condition": "C",
+      "topic": "medium",
+      "prompt": "初中物理：牛顿第一定律",
+      "run": 1,
+      "ok": true,
+      "deck_id": "14e53f7fe6ed",
+      "perf": {
+        "task_id": "f8caf0a9dfe1",
+        "created_at": 1796913833.68,
+        "model": "deepseek-v4.1-flash",
+        "thinking_mode": "off",
+        "prompt_chars": 11,
+        "ok": true,
+        "error_code": null,
+        "slides": 13,
+        "deck_id": "14e53f7fe6ed",
+        "content_mode": "batch:4x3",
+        "total_ms": 20484.1,
+        "retries": 0,
+        "llm_call_count": 5,
+        "stages": {
+          "topic_analysis": {
+            "status": "skipped",
+            "ms": null,
+            "started_at": null,
+            "ended_at": 1796913833.68,
+            "error_code": null,
+            "detail": {
+              "merged_into": "outline",
+              "reason": "主题分析与大纲规划由同一次 LLM 调用完成"
+            }
+          },
+          "outline": {
+            "status": "done",
+            "ms": 7375.8,
+            "started_at": 1796913833.68,
+            "ended_at": 1796913841.055,
+            "error_code": null,
+            "detail": {
+              "model": "deepseek-v4.1-flash",
+              "slides": 13
+            }
+          },
+          "content": {
+            "status": "done",
+            "ms": 12951.4,
+            "started_at": 1796913841.055,
+            "ended_at": 1796913854.007,
+            "error_code": null,
+            "detail": {
+              "slides": 13,
+              "mode": "batch:4x3",
+              "batches": 4,
+              "batch_size": 4,
+              "parallel": 3,
+              "failed_batches": 0,
+              "serial_fallback": 0
+            }
+          },
+          "quality_check": {
+            "status": "done",
+            "ms": 0.2,
+            "started_at": 1796913854.007,
+            "ended_at": 1796913854.007,
+            "error_code": null,
+            "detail": {
+              "issues_before": 0,
+              "issues_after": 0,
+              "repaired": false
+            }
+          },
+          "page_design": {
+            "status": "done",
+            "ms": 0.2,
+            "started_at": 1796913854.007,
+            "ended_at": 1796913854.008,
+            "error_code": null,
+            "detail": {
+              "slides": 13,
+              "layouts": 11
+            }
+          },
+          "file_build": {
+            "status": "done",
+            "ms": 143.7,
+            "started_at": 1796913854.008,
+            "ended_at": 1796913854.151,
+            "error_code": null,
+            "detail": {
+              "bytes": 61317
+            }
+          },
+          "final_check": {
+            "status": "done",
+            "ms": 6.5,
+            "started_at": 1796913854.151,
+            "ended_at": 1796913854.158,
+            "error_code": null,
+            "detail": {
+              "deck_id": "14e53f7fe6ed"
+            }
+          }
+        },
+        "llm_calls": [
+          {
+            "purpose": "outline",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 7375.7,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 869,
+            "completion_tokens": 760,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 768,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8903.0,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1863,
+            "completion_tokens": 623,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8357.5,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1854,
+            "completion_tokens": 1127,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 2741.7,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1736,
+            "completion_tokens": 217,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 11859.9,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1864,
+            "completion_tokens": 933,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          }
+        ]
+      },
+      "quality": {
+        "slides": 13,
+        "issues": 0,
+        "issue_samples": [],
+        "avg_substance": 5.0,
+        "empty_pages": 0,
+        "field_completeness": 1.0,
+        "length_fit": 0.781,
+        "distinct_layouts": 11,
+        "avg_chars_per_page": 153.1,
+        "exercise_answer_match": true,
+        "rule_score": 95.6
+      }
+    },
+    {
+      "condition": "C",
+      "topic": "medium",
+      "prompt": "初中物理：牛顿第一定律",
+      "run": 2,
+      "ok": true,
+      "deck_id": "87286e2e6742",
+      "perf": {
+        "task_id": "63244af43144",
+        "created_at": 1796913854.165,
+        "model": "deepseek-v4.1-flash",
+        "thinking_mode": "off",
+        "prompt_chars": 11,
+        "ok": true,
+        "error_code": null,
+        "slides": 15,
+        "deck_id": "87286e2e6742",
+        "content_mode": "batch:4x3",
+        "total_ms": 24434.3,
+        "retries": 0,
+        "llm_call_count": 5,
+        "stages": {
+          "topic_analysis": {
+            "status": "skipped",
+            "ms": null,
+            "started_at": null,
+            "ended_at": 1796913854.166,
+            "error_code": null,
+            "detail": {
+              "merged_into": "outline",
+              "reason": "主题分析与大纲规划由同一次 LLM 调用完成"
+            }
+          },
+          "outline": {
+            "status": "done",
+            "ms": 8909.1,
+            "started_at": 1796913854.166,
+            "ended_at": 1796913863.074,
+            "error_code": null,
+            "detail": {
+              "model": "deepseek-v4.1-flash",
+              "slides": 15
+            }
+          },
+          "content": {
+            "status": "done",
+            "ms": 15332.5,
+            "started_at": 1796913863.074,
+            "ended_at": 1796913878.407,
+            "error_code": null,
+            "detail": {
+              "slides": 15,
+              "mode": "batch:4x3",
+              "batches": 4,
+              "batch_size": 4,
+              "parallel": 3,
+              "failed_batches": 0,
+              "serial_fallback": 0
+            }
+          },
+          "quality_check": {
+            "status": "done",
+            "ms": 0.3,
+            "started_at": 1796913878.407,
+            "ended_at": 1796913878.407,
+            "error_code": null,
+            "detail": {
+              "issues_before": 0,
+              "issues_after": 0,
+              "repaired": false
+            }
+          },
+          "page_design": {
+            "status": "done",
+            "ms": 0.2,
+            "started_at": 1796913878.407,
+            "ended_at": 1796913878.407,
+            "error_code": null,
+            "detail": {
+              "slides": 15,
+              "layouts": 11
+            }
+          },
+          "file_build": {
+            "status": "done",
+            "ms": 177.9,
+            "started_at": 1796913878.407,
+            "ended_at": 1796913878.586,
+            "error_code": null,
+            "detail": {
+              "bytes": 66490
+            }
+          },
+          "final_check": {
+            "status": "done",
+            "ms": 7.5,
+            "started_at": 1796913878.586,
+            "ended_at": 1796913878.593,
+            "error_code": null,
+            "detail": {
+              "deck_id": "87286e2e6742"
+            }
+          }
+        },
+        "llm_calls": [
+          {
+            "purpose": "outline",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8909.1,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 869,
+            "completion_tokens": 906,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 768,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 6382.9,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1872,
+            "completion_tokens": 954,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8485.3,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1882,
+            "completion_tokens": 912,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 12077.3,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1877,
+            "completion_tokens": 696,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 6858.3,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1816,
+            "completion_tokens": 841,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          }
+        ]
+      },
+      "quality": {
+        "slides": 15,
+        "issues": 0,
+        "issue_samples": [],
+        "avg_substance": 4.93,
+        "empty_pages": 0,
+        "field_completeness": 1.0,
+        "length_fit": 0.658,
+        "distinct_layouts": 11,
+        "avg_chars_per_page": 148.6,
+        "exercise_answer_match": true,
+        "rule_score": 93.2
+      }
+    },
+    {
+      "condition": "C",
+      "topic": "medium",
+      "prompt": "初中物理：牛顿第一定律",
+      "run": 3,
+      "ok": true,
+      "deck_id": "72089002fa23",
+      "perf": {
+        "task_id": "70e367ac7e73",
+        "created_at": 1796913878.601,
+        "model": "deepseek-v4.1-flash",
+        "thinking_mode": "off",
+        "prompt_chars": 11,
+        "ok": true,
+        "error_code": null,
+        "slides": 14,
+        "deck_id": "72089002fa23",
+        "content_mode": "batch:4x3",
+        "total_ms": 18474.1,
+        "retries": 0,
+        "llm_call_count": 5,
+        "stages": {
+          "topic_analysis": {
+            "status": "skipped",
+            "ms": null,
+            "started_at": null,
+            "ended_at": 1796913878.601,
+            "error_code": null,
+            "detail": {
+              "merged_into": "outline",
+              "reason": "主题分析与大纲规划由同一次 LLM 调用完成"
+            }
+          },
+          "outline": {
+            "status": "done",
+            "ms": 6635.8,
+            "started_at": 1796913878.601,
+            "ended_at": 1796913885.237,
+            "error_code": null,
+            "detail": {
+              "model": "deepseek-v4.1-flash",
+              "slides": 14
+            }
+          },
+          "content": {
+            "status": "done",
+            "ms": 11648.0,
+            "started_at": 1796913885.237,
+            "ended_at": 1796913896.885,
+            "error_code": null,
+            "detail": {
+              "slides": 14,
+              "mode": "batch:4x3",
+              "batches": 4,
+              "batch_size": 4,
+              "parallel": 3,
+              "failed_batches": 0,
+              "serial_fallback": 0
+            }
+          },
+          "quality_check": {
+            "status": "done",
+            "ms": 0.2,
+            "started_at": 1796913896.885,
+            "ended_at": 1796913896.885,
+            "error_code": null,
+            "detail": {
+              "issues_before": 0,
+              "issues_after": 0,
+              "repaired": false
+            }
+          },
+          "page_design": {
+            "status": "done",
+            "ms": 0.2,
+            "started_at": 1796913896.885,
+            "ended_at": 1796913896.886,
+            "error_code": null,
+            "detail": {
+              "slides": 14,
+              "layouts": 11
+            }
+          },
+          "file_build": {
+            "status": "done",
+            "ms": 175.2,
+            "started_at": 1796913896.886,
+            "ended_at": 1796913897.061,
+            "error_code": null,
+            "detail": {
+              "bytes": 62786
+            }
+          },
+          "final_check": {
+            "status": "done",
+            "ms": 7.7,
+            "started_at": 1796913897.061,
+            "ended_at": 1796913897.069,
+            "error_code": null,
+            "detail": {
+              "deck_id": "72089002fa23"
+            }
+          }
+        },
+        "llm_calls": [
+          {
+            "purpose": "outline",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 6635.8,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 869,
+            "completion_tokens": 765,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 768,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8586.1,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1841,
+            "completion_tokens": 654,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8534.1,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1860,
+            "completion_tokens": 978,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 7428.2,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1882,
+            "completion_tokens": 1142,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 3061.5,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1727,
+            "completion_tokens": 211,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          }
+        ]
+      },
+      "quality": {
+        "slides": 14,
+        "issues": 0,
+        "issue_samples": [],
+        "avg_substance": 4.92,
+        "empty_pages": 0,
+        "field_completeness": 1.0,
+        "length_fit": 0.552,
+        "distinct_layouts": 11,
+        "avg_chars_per_page": 134.9,
+        "exercise_answer_match": true,
+        "rule_score": 91.0
+      }
+    },
+    {
+      "condition": "C",
+      "topic": "code",
+      "prompt": "Python print() 入门教学",
+      "run": 1,
+      "ok": true,
+      "deck_id": "bec301ca5be2",
+      "perf": {
+        "task_id": "c354811a2fe1",
+        "created_at": 1796913897.078,
+        "model": "deepseek-v4.1-flash",
+        "thinking_mode": "off",
+        "prompt_chars": 19,
+        "ok": true,
+        "error_code": null,
+        "slides": 15,
+        "deck_id": "bec301ca5be2",
+        "content_mode": "batch:4x3",
+        "total_ms": 20529.7,
+        "retries": 0,
+        "llm_call_count": 5,
+        "stages": {
+          "topic_analysis": {
+            "status": "skipped",
+            "ms": null,
+            "started_at": null,
+            "ended_at": 1796913897.078,
+            "error_code": null,
+            "detail": {
+              "merged_into": "outline",
+              "reason": "主题分析与大纲规划由同一次 LLM 调用完成"
+            }
+          },
+          "outline": {
+            "status": "done",
+            "ms": 5902.7,
+            "started_at": 1796913897.078,
+            "ended_at": 1796913902.98,
+            "error_code": null,
+            "detail": {
+              "model": "deepseek-v4.1-flash",
+              "slides": 15
+            }
+          },
+          "content": {
+            "status": "done",
+            "ms": 14403.0,
+            "started_at": 1796913902.98,
+            "ended_at": 1796913917.383,
+            "error_code": null,
+            "detail": {
+              "slides": 15,
+              "mode": "batch:4x3",
+              "batches": 4,
+              "batch_size": 4,
+              "parallel": 3,
+              "failed_batches": 0,
+              "serial_fallback": 0
+            }
+          },
+          "quality_check": {
+            "status": "done",
+            "ms": 0.6,
+            "started_at": 1796913917.383,
+            "ended_at": 1796913917.384,
+            "error_code": null,
+            "detail": {
+              "issues_before": 0,
+              "issues_after": 0,
+              "repaired": false
+            }
+          },
+          "page_design": {
+            "status": "done",
+            "ms": 0.4,
+            "started_at": 1796913917.384,
+            "ended_at": 1796913917.384,
+            "error_code": null,
+            "detail": {
+              "slides": 15,
+              "layouts": 12
+            }
+          },
+          "file_build": {
+            "status": "done",
+            "ms": 208.4,
+            "started_at": 1796913917.384,
+            "ended_at": 1796913917.593,
+            "error_code": null,
+            "detail": {
+              "bytes": 67129
+            }
+          },
+          "final_check": {
+            "status": "done",
+            "ms": 7.6,
+            "started_at": 1796913917.593,
+            "ended_at": 1796913917.6,
+            "error_code": null,
+            "detail": {
+              "deck_id": "bec301ca5be2"
+            }
+          }
+        },
+        "llm_calls": [
+          {
+            "purpose": "outline",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 5902.7,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 869,
+            "completion_tokens": 910,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 768,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8074.1,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1862,
+            "completion_tokens": 642,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8093.2,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1880,
+            "completion_tokens": 921,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 7787.5,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1877,
+            "completion_tokens": 1145,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 6328.4,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1805,
+            "completion_tokens": 815,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          }
+        ]
+      },
+      "quality": {
+        "slides": 15,
+        "issues": 0,
+        "issue_samples": [],
+        "avg_substance": 5.79,
+        "empty_pages": 0,
+        "field_completeness": 1.0,
+        "length_fit": 0.886,
+        "distinct_layouts": 12,
+        "avg_chars_per_page": 190.7,
+        "exercise_answer_match": true,
+        "rule_score": 97.7
+      }
+    },
+    {
+      "condition": "C",
+      "topic": "code",
+      "prompt": "Python print() 入门教学",
+      "run": 2,
+      "ok": true,
+      "deck_id": "ef9b7d8af914",
+      "perf": {
+        "task_id": "6c09d10288b8",
+        "created_at": 1796913917.609,
+        "model": "deepseek-v4.1-flash",
+        "thinking_mode": "off",
+        "prompt_chars": 19,
+        "ok": true,
+        "error_code": null,
+        "slides": 14,
+        "deck_id": "ef9b7d8af914",
+        "content_mode": "batch:4x3",
+        "total_ms": 16785.1,
+        "retries": 0,
+        "llm_call_count": 5,
+        "stages": {
+          "topic_analysis": {
+            "status": "skipped",
+            "ms": null,
+            "started_at": null,
+            "ended_at": 1796913917.609,
+            "error_code": null,
+            "detail": {
+              "merged_into": "outline",
+              "reason": "主题分析与大纲规划由同一次 LLM 调用完成"
+            }
+          },
+          "outline": {
+            "status": "done",
+            "ms": 5300.7,
+            "started_at": 1796913917.609,
+            "ended_at": 1796913922.91,
+            "error_code": null,
+            "detail": {
+              "model": "deepseek-v4.1-flash",
+              "slides": 14
+            }
+          },
+          "content": {
+            "status": "done",
+            "ms": 11283.1,
+            "started_at": 1796913922.91,
+            "ended_at": 1796913934.193,
+            "error_code": null,
+            "detail": {
+              "slides": 14,
+              "mode": "batch:4x3",
+              "batches": 4,
+              "batch_size": 4,
+              "parallel": 3,
+              "failed_batches": 0,
+              "serial_fallback": 0
+            }
+          },
+          "quality_check": {
+            "status": "done",
+            "ms": 0.3,
+            "started_at": 1796913934.193,
+            "ended_at": 1796913934.193,
+            "error_code": null,
+            "detail": {
+              "issues_before": 0,
+              "issues_after": 0,
+              "repaired": false
+            }
+          },
+          "page_design": {
+            "status": "done",
+            "ms": 0.3,
+            "started_at": 1796913934.193,
+            "ended_at": 1796913934.193,
+            "error_code": null,
+            "detail": {
+              "slides": 14,
+              "layouts": 12
+            }
+          },
+          "file_build": {
+            "status": "done",
+            "ms": 186.6,
+            "started_at": 1796913934.193,
+            "ended_at": 1796913934.38,
+            "error_code": null,
+            "detail": {
+              "bytes": 64080
+            }
+          },
+          "final_check": {
+            "status": "done",
+            "ms": 7.2,
+            "started_at": 1796913934.38,
+            "ended_at": 1796913934.387,
+            "error_code": null,
+            "detail": {
+              "deck_id": "ef9b7d8af914"
+            }
+          }
+        },
+        "llm_calls": [
+          {
+            "purpose": "outline",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 5300.6,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 869,
+            "completion_tokens": 796,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 768,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8217.1,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1842,
+            "completion_tokens": 740,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 9305.6,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1861,
+            "completion_tokens": 1156,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8699.8,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1903,
+            "completion_tokens": 1310,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 3065.7,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1721,
+            "completion_tokens": 256,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1536,
+            "error_code": null
+          }
+        ]
+      },
+      "quality": {
+        "slides": 14,
+        "issues": 0,
+        "issue_samples": [],
+        "avg_substance": 5.38,
+        "empty_pages": 0,
+        "field_completeness": 1.0,
+        "length_fit": 0.963,
+        "distinct_layouts": 12,
+        "avg_chars_per_page": 224.7,
+        "exercise_answer_match": true,
+        "rule_score": 99.2
+      }
+    },
+    {
+      "condition": "C",
+      "topic": "code",
+      "prompt": "Python print() 入门教学",
+      "run": 3,
+      "ok": true,
+      "deck_id": "5b59d6390e44",
+      "perf": {
+        "task_id": "116b7c9a4cc9",
+        "created_at": 1796913934.396,
+        "model": "deepseek-v4.1-flash",
+        "thinking_mode": "off",
+        "prompt_chars": 19,
+        "ok": true,
+        "error_code": null,
+        "slides": 16,
+        "deck_id": "5b59d6390e44",
+        "content_mode": "batch:4x3",
+        "total_ms": 22115.4,
+        "retries": 0,
+        "llm_call_count": 5,
+        "stages": {
+          "topic_analysis": {
+            "status": "skipped",
+            "ms": null,
+            "started_at": null,
+            "ended_at": 1796913934.396,
+            "error_code": null,
+            "detail": {
+              "merged_into": "outline",
+              "reason": "主题分析与大纲规划由同一次 LLM 调用完成"
+            }
+          },
+          "outline": {
+            "status": "done",
+            "ms": 6287.1,
+            "started_at": 1796913934.396,
+            "ended_at": 1796913940.684,
+            "error_code": null,
+            "detail": {
+              "model": "deepseek-v4.1-flash",
+              "slides": 16
+            }
+          },
+          "content": {
+            "status": "done",
+            "ms": 15604.6,
+            "started_at": 1796913940.684,
+            "ended_at": 1796913956.288,
+            "error_code": null,
+            "detail": {
+              "slides": 16,
+              "mode": "batch:4x3",
+              "batches": 4,
+              "batch_size": 4,
+              "parallel": 3,
+              "failed_batches": 0,
+              "serial_fallback": 0
+            }
+          },
+          "quality_check": {
+            "status": "done",
+            "ms": 0.3,
+            "started_at": 1796913956.288,
+            "ended_at": 1796913956.288,
+            "error_code": null,
+            "detail": {
+              "issues_before": 0,
+              "issues_after": 0,
+              "repaired": false
+            }
+          },
+          "page_design": {
+            "status": "done",
+            "ms": 0.2,
+            "started_at": 1796913956.288,
+            "ended_at": 1796913956.288,
+            "error_code": null,
+            "detail": {
+              "slides": 16,
+              "layouts": 12
+            }
+          },
+          "file_build": {
+            "status": "done",
+            "ms": 208.5,
+            "started_at": 1796913956.288,
+            "ended_at": 1796913956.497,
+            "error_code": null,
+            "detail": {
+              "bytes": 70059
+            }
+          },
+          "final_check": {
+            "status": "done",
+            "ms": 6.8,
+            "started_at": 1796913956.497,
+            "ended_at": 1796913956.504,
+            "error_code": null,
+            "detail": {
+              "deck_id": "5b59d6390e44"
+            }
+          }
+        },
+        "llm_calls": [
+          {
+            "purpose": "outline",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 6287.0,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 869,
+            "completion_tokens": 1021,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 768,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8206.3,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1882,
+            "completion_tokens": 663,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 8852.1,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1876,
+            "completion_tokens": 991,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 7844.7,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1905,
+            "completion_tokens": 1074,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          },
+          {
+            "purpose": "content",
+            "model": "deepseek-v4.1-flash",
+            "thinking_mode": "off",
+            "thinking_applied": true,
+            "ms": 7397.8,
+            "ok": true,
+            "retries": 0,
+            "prompt_tokens": 1875,
+            "completion_tokens": 1000,
+            "reasoning_tokens": null,
+            "cached_prompt_tokens": 1664,
+            "error_code": null
+          }
+        ]
+      },
+      "quality": {
+        "slides": 16,
+        "issues": 0,
+        "issue_samples": [],
+        "avg_substance": 5.73,
+        "empty_pages": 0,
+        "field_completeness": 1.0,
+        "length_fit": 0.948,
+        "distinct_layouts": 12,
+        "avg_chars_per_page": 205.3,
+        "exercise_answer_match": true,
+        "rule_score": 99.0
+      }
+    }
+  ],
+  "summary": {
+    "runs": 9,
+    "succeeded": 9,
+    "failure_rate": 0.0,
+    "total_ms": {
+      "avg": 24157.3,
+      "median": 22115.4,
+      "min": 16785.1,
+      "max": 35187.1,
+      "n": 9
+    },
+    "stages": {
+      "topic_analysis": {
+        "avg": null,
+        "median": null,
+        "min": null,
+        "max": null,
+        "n": 0
+      },
+      "outline": {
+        "avg": 6253.0,
+        "median": 5902.7,
+        "min": 4902.5,
+        "max": 8909.1,
+        "n": 9
+      },
+      "content": {
+        "avg": 12787.4,
+        "median": 12370.4,
+        "min": 9507.2,
+        "max": 15604.6,
+        "n": 9
+      },
+      "quality_check": {
+        "avg": 4934.7,
+        "median": 0.3,
+        "min": 0.2,
+        "max": 16918.5,
+        "n": 9
+      },
+      "page_design": {
+        "avg": 0.2,
+        "median": 0.2,
+        "min": 0.2,
+        "max": 0.4,
+        "n": 9
+      },
+      "file_build": {
+        "avg": 167.8,
+        "median": 175.2,
+        "min": 123.5,
+        "max": 208.5,
+        "n": 9
+      },
+      "final_check": {
+        "avg": 7.3,
+        "median": 7.3,
+        "min": 6.5,
+        "max": 8.1,
+        "n": 9
+      }
+    },
+    "avg_llm_calls": 5.22,
+    "avg_retries": 0.0,
+    "avg_slides": 14.0
+  },
+  "deleted_decks": [
+    "74570df89b91",
+    "ef8bf1cce748",
+    "bf69f8c7dcd3",
+    "14e53f7fe6ed",
+    "87286e2e6742",
+    "72089002fa23",
+    "bec301ca5be2",
+    "ef9b7d8af914",
+    "5b59d6390e44"
+  ],
+  "generated_at": "2026-12-10 22:45:56"
+}
